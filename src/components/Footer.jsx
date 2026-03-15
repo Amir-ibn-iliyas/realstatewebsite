@@ -40,7 +40,7 @@ export default function Footer() {
             <NavLink to="/" className="hover:text-white hover:translate-x-1 transition-all w-fit">Home</NavLink>
             <NavLink to="#projects" className="hover:text-white hover:translate-x-1 transition-all w-fit">Portfolio</NavLink>
             <NavLink to="#about" className="hover:text-white hover:translate-x-1 transition-all w-fit">Company</NavLink>
-            <NavLink to="/contact" className="hover:text-white hover:translate-x-1 transition-all w-fit">Contact</NavLink>
+            <NavLink to="#contact" className="hover:text-white hover:translate-x-1 transition-all w-fit">Contact</NavLink>
           </nav>
         </div>
 
